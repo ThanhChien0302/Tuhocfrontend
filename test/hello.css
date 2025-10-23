@@ -1,0 +1,98 @@
+.nav {
+    width: 100%;
+    height: auto;
+    background-color: red;
+    text-align: center;
+}
+
+.nav a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px 20px;
+}
+
+.nav a:hover {
+    color: rgb(124, 35, 35);
+    background-color: aliceblue;
+}
+
+.container {
+    width: 100%;
+    height: auto;
+    background-color: red;
+    display: flex;
+}
+
+.left {
+    width: 40%;
+    height: auto;
+    color: white;
+    padding: 10px 10px;
+}
+
+.left a {
+    text-decoration: none;
+    color: white;
+    padding-left: 15px;
+    display: inline-block;
+}
+
+.left img {
+    width: 100%;
+    border: 5px solid white;
+    margin-left: -15px;
+
+}
+
+.left p {
+    font-size: 16px;
+    padding: 0px 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.left span {
+    padding-left: 15px;
+    display: inline-block;
+}
+
+.right {
+    width: 60%;
+    color: rgb(23, 211, 45);
+}
+
+.right .khoi {
+    background-color: gray;
+    height: 100px;
+    padding: 5px;
+    border-bottom: solid red;
+}
+.khoi a.picture{
+    display:  block;
+    margin-right: 5px ;
+    width: 150px;
+    float: left;
+
+}
+.khoi a.picture img{
+    width: 150px;
+    border: 3px solid white;
+    margin-right: 5px ;
+    
+    margin-right: 10px;
+}
+.khoi a{
+    text-decoration: none;
+    color: white;
+    width: 400px;
+
+}
+.khoi a :hover{
+    text-decoration: underline;
+}
+ .khoi p{
+    color: white;
+    font-size: 16px;
+ }

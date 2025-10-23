@@ -1,0 +1,43 @@
+*{margin: 0;padding: 0;}
+header{
+    height: 42px;
+    background: #3b5998;
+    padding-left: 65%;                
+    width: 100%;
+}
+.phantu{
+    float: left;
+    width: 40px;
+    position: relative;
+}
+.bieutuong{
+    width: 42px;    
+    font-size: 18px;    
+    padding: 10px 10px;    
+    cursor: pointer; 
+    transition: 0.4s;
+}
+.bieutuong i{
+    font-size: 20px;
+    cursor: pointer;
+}
+.noidung{
+    position: absolute;
+    width: 141px;
+    font-size: 13px;
+    top: 43px;
+    right: 3px;
+    visibility: hidden;
+}
+.active{
+    visibility: visible;
+}
+.iconxanh{
+    color: #0866FF;
+}
+.noidung li:hover{
+    background-color: #3b5998;
+    color: white;
+    cursor: pointer;
+
+}

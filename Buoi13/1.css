@@ -1,0 +1,15 @@
+.khoi{
+    width: 200px;
+    height: 100px;
+    background-color: red;
+}
+.tron{
+    border-radius: 50%;
+}
+.kt{
+    width: 200px;
+}
+.quaphai{
+    margin-left: 100px;
+    transition: 0,5s;
+}

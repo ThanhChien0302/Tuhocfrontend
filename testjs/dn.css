@@ -1,0 +1,39 @@
+#scroll-top{
+    position: fixed;
+    top: -120%;
+    right:1rem;
+    padding: 16px 18px;
+    font-size: 20px;
+    background:var(--red);
+    color: #fff;
+    border-radius: 10px;
+    transition: 2s linear;
+    z-index: 10000;
+    cursor: pointer;
+    visibility: hidden;
+    
+}
+
+#scroll-top.hientop{
+    top:calc(100% - 100px);
+    visibility: visible;
+  }
+
+/* #scroll-top{
+    position: fixed;
+    top: -120%;
+    right: 1rem;
+    padding: 0.2rem 1.2rem;
+    font-size: 4rem;
+    background:var(--red);
+    color: #fff;
+    border-radius: .5rem;
+    transition: 2s linear;
+    z-index: 10000;
+    cursor: pointer;
+    visibility: hidden;
+  }
+  #scroll-top.hientop{
+    top:calc(100% - 10rem);
+    visibility: visible;
+  } */

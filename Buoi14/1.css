@@ -1,0 +1,98 @@
+*{margin: 0;padding: 0;
+box-sizing:border-box ;
+text-decoration: none;
+transition: all .0.2s linear;
+}
+header{
+    width: 100%;
+    background-color: aliceblue;
+    padding: 1rem 8%;
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    box-shadow: 0 .5rem 1rem rgba(103, 99, 99, 0.575);
+}
+header .logo{
+    font-size: 2rem;
+}
+header .menu{
+    float: right;
+}
+.noidung a{
+    display: block;
+
+}
+.phantu{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    gap: 0.5rem;
+
+}
+.noidung, .noidung1{
+    position: absolute;
+    right: 50px;
+    width: 3rem;
+    padding-top: 0.5rem;
+    visibility: hidden;   
+}
+.noidung  a{
+    display: block;
+    color: black;
+    padding: 0.4rem;
+}
+.noidung1  a{
+    display: block;
+    color: black;
+    padding: 0.1rem;
+}
+.noidung a:hover{
+background-color: cadetblue;
+color: white;
+}
+.noidung1 a:hover{
+background-color: cadetblue;
+color: white;
+}
+.active{
+    visibility: visible;
+}
+
+
+.xanh{
+    color: blue;
+}
+.bieutuong, .bieutuong1, .bieutuong2{
+    background-color: gainsboro;
+    padding: 0.8rem;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+.bieutuong, .bieutuong1 , .bieutuong2 i{
+    font-size: 1.5rem;
+}
+.popup{
+    width: 25rem;
+    border: 1px solid red;
+    position: fixed;
+    /* cong thuc dua ra giua */
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    visibility: visible;
+}
+.anpopup{
+    visibility: hidden;
+}
+.popup i{
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: absolute;
+    top: -1.5rem;
+    right: -1.5rem;
+}
+.popup img{
+    width: 100%;
+}

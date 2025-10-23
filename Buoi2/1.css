@@ -1,0 +1,25 @@
+h1{
+    color: aqua;
+}
+.td2{
+    color: black;
+    font-size: 31px;
+}
+#noidung1{
+    color: darkblue;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid darkblue;
+    /* display: inline; */
+    padding: 20px; /* khoang cach ben trong*/
+    margin: 30px;  /* khoang cach ben Ngoai*/
+
+}
+
+a{
+    font-size: 30px;
+    text-decoration: none; /* bo gach chan*/
+    border: 3px solid darkblue;
+    /* display: block; */
+
+}

@@ -1,0 +1,27 @@
+.nav{
+    width: 100%;
+    height: auto;
+    background-color:#7fbe52;
+    text-align: center;
+    display: flex; 
+    align-items: center; 
+
+}
+.nav a{
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase; /* chữ in hoa */
+    padding: 10px 20px;
+    display: inline-block;
+}
+.nav a:hover{
+    background-color:#80a763 ;
+    color: white;
+}
+.icon1{
+    font-size: 60px;
+    color: white;
+    transition: 1s;
+    display: flex;
+}

@@ -1,0 +1,86 @@
+.col1{
+    width: 40%;
+    background-color: rgb(242, 22, 22);
+    color: white;
+    padding: 10px;
+}
+.col1 img{
+    width: 100%;
+    border: 3px solid white;
+}
+.col1 h2{
+    margin: 15px 0 5px;
+
+}
+.col1 span{
+    
+}
+.col1 h2{
+    
+}
+.col2{
+    width: 60%;
+    background-color: blue;
+}
+.mot img{
+    width: 30%;
+    border: 1px solid white;
+    float: left;
+    margin: 10px 0 3px;
+
+    
+}
+.mot h2{
+    color: white;
+}
+.mot span{
+    color: white;
+}
+.mot p{
+    color: white;
+}
+.hai img{
+    width: 30%;
+    border: 1px solid white;
+    float: left;
+    
+}
+.hai h2{
+    color: white;
+}
+.hai span{
+    color: white;
+}
+.hai p{
+    color: white;
+}
+.ba img{
+    width: 30%;
+    border: 1px solid white;
+    float: left;
+   
+}
+.ba h2{
+    color: white;
+}
+.ba span{
+    color: white;
+}
+.ba p{
+    color: white;
+}
+.bon img{
+    width: 30%;
+    border: 1px solid white;
+    float: left;
+    
+}
+.bon h2{
+    color: white;
+}
+.bon span{
+    color: white;
+}
+.bon p{
+    color: white;
+}

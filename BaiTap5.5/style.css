@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header_container{
+    height: 150px;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 900;
+    
+}
+.header{
+    height: 100px;
+    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    
+}
+.quocki{
+    float: right;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 10px;
+    width: 300px;
+    
+}
+.quocki a{
+    float: right;
+    display: block;
+    margin: 2px 0;
+    padding: 1px 7px;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.quocki a:hover{
+     opacity: 1; /* độ mờ  */
+    cursor: pointer;
+}
+.logo{
+    height: 80px;
+    width: auto;
+    margin-top: 5px;
+    margin-bottom: 0;
+    position: relative;
+    margin: 10px 0;
+    float: left;
+}
+.logo a{
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    text-indent: -99px;
+}
+.logo img{
+    height: 100%;
+    width: auto;
+    display: block;
+    border: 1px solid #fff;
+}
+.booking{
+    text-transform: inherit;
+    float: right;
+    font-size: 11px;
+    margin: 30px auto 10px;
+    width: 680px;
+}
+.booking h2{
+    font-size: 20px;
+    text-transform: uppercase;
+    text-align: left;
+    margin-bottom: 5px;
+    line-height: 20px;
+}

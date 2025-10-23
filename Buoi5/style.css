@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+body, html{
+    width: 100%;
+    height: 100%;
+}
+.part1, .part2, .part3, .part4{
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+
+}
+.part1{
+    background-image: url(./images/1.jpg);
+   
+}
+.part1 .content{
+    text-align: right;
+    /* border: 1px solid red; */
+    width: 800px;
+    margin: auto;
+    transform: translateY(250px);
+}
+.part1 .content .text1{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.part1 .content .text2{
+    font-size: 50px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.part1 .node{
+    color: white;
+    background-color: black;
+    padding: 7px 15px;
+    font-size: 18px;
+}
+.part1 .node:hover{
+    color: black;
+    border: 1px solid black;
+    background-color: transparent;
+}
+.part2{
+    background-image: url(./images/2.jpg);
+    
+    color: white;
+    text-align: center;
+}
+.part2 .content{
+    transform: translateY(250px);
+}
+.part2 .text1{
+    font-size: 20px;
+    margin-bottom: 15px;
+
+}
+.part2 .text2{
+    font-size: 60px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.part2 .node{
+    font-size: 18px;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    padding: 7px 15px;
+}
+.part2 .node:hover{
+    color: black;
+    background-color: white;
+}
+.part3{
+    background-image: url(./images/3.jpg);
+}
+.part3 .content{
+    width: 800px;
+    margin: auto;
+    transform: translateY(250px);
+}
+.part3 .content .text1{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.part3 .content .text2{
+    font-size: 50px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.part3 .node{
+    font-size: 18px;
+    padding:  7px 15px;
+    color: black;
+    border: 1px solid black;
+    background-color: transparent;
+    
+}
+.part3 .node:hover{
+    color: white;
+    background-color: black;
+}
+.part4{
+    background-image: url(./images/4.jpg);
+    color: white;
+    text-align: center;
+}
+.part4 .content{
+    transform: translateY(250px);
+}
+.part4 .text1{
+    font-size: 20px;
+    margin-bottom: 15px;
+
+}
+.part4 .text2{
+    font-size: 60px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.part4 .node{
+    font-size: 18px;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    padding: 7px 15px;
+}
+.part4 .node:hover{
+    color: black;
+    background-color: white;
+}

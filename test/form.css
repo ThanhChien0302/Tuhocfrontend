@@ -1,0 +1,41 @@
+form{
+    width: 500px;
+    height: auto;
+    border: 1px solid red;
+    border-radius: 10px;
+    margin: auto;
+}
+.td{
+    background-color: red;
+    color: white;
+    font-size: 25px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 10px;
+}
+.text{
+    padding: 10px 15px; 
+}
+input{
+    width: 90%;
+    margin-left: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #480606;
+    margin-bottom: 10px;
+}
+.nut{
+    text-align: center;
+    margin: 10 0;
+}
+button{
+  background-color: rgb(128, 0, 28);
+  color: aliceblue;
+  border-radius: 5px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+button:hover{
+    background-color: aqua;
+    color: blue;
+}

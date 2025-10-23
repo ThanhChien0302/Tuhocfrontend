@@ -1,0 +1,74 @@
+.container{
+    width: 100%;
+    display: flex;
+}
+h1{
+    text-transform: uppercase;
+    text-align: center;
+}
+.box1{
+    width: 22%; 
+    padding: 20px; 
+    border-radius: 10px ;
+    border: 2px solid white;
+    background-color: #a9e6f1;
+    align-items: center;
+  }
+.box2{
+    width: 22%; 
+    padding: 20px; 
+    border-radius: 10px ;
+    border: 2px solid white;
+    background-color: #f1a9e0;
+    align-items: center;
+  }
+.box3{
+    width: 22%; 
+    padding: 20px; 
+    border-radius: 10px ;
+    border: 2px solid white;
+    background-color: #c2e10f;
+    align-items: center;
+  }
+.box4{
+    width: 22%; 
+    padding: 20px; 
+    border-radius: 10px ;
+    border: 2px solid white;
+    background-color: #a9f1c5;
+    align-items: center;
+  }
+  .box4 span{
+    color: #1fbad5;
+}
+.box3 p span{
+    color: #f90909;
+
+}
+.box1 p span{
+    color: #f90909;
+
+}
+.box1 h1 {
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+.box2 h1 {
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+.box3 h1 {
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+.box4 h1 {
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+.box1 .icon1{
+    font-size: 30px;
+    color: rgb(118, 177, 230);
+    transition: 1s;
+    align-items: center;
+    flex-direction: column;
+}

@@ -1,0 +1,46 @@
+body{
+    background-color: rgba(0, 0, 0, 0.575);
+}
+.container{
+    width: 500px;
+    margin: 20px 500px;
+    border: 5px solid white;
+    border-radius: 10px;
+}
+.form-container{
+    background-color: rgb(224, 216, 216);
+    padding: 20px;
+    border-radius: 20px;
+}
+h1{
+    text-align: center;
+    color: rgb(145, 162, 177);
+    margin-bottom: 30px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 0; 
+    border-bottom: 1.5px solid black; /* Thêm dòng kẻ ở dưới */
+    background: transparent;
+    
+}
+button{
+    width: 100%;
+    background-color: bisque;
+    padding: 10px;
+    color: black;
+    border: none;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: rgb(99, 71, 39);
+    color: rgba(0, 0, 0, 0.285);
+}
+.icon{
+    display: flex;
+    align-items: center;
+    font-size: 19px;
+    text-align: center;
+}

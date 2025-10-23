@@ -1,0 +1,101 @@
+.nav{
+    width: 100%;
+    height: auto;
+    background-color:red;
+    text-align: center;
+
+}
+.nav a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: uppercase; /* chữ in hoa */
+    padding: 10px 20px;
+    display: inline-block;
+}
+.nav a:hover{
+    background-color: white;
+    color: red;
+}
+.content{
+    width: 900px;
+    height: auto;
+    background-color: red;
+    display: flex;
+
+}
+.left{
+    width: 300px;
+    height: auto;
+    color: white;
+    padding: 10px;
+
+    
+    
+}
+.left a{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    padding-left: 15px;
+    display: inline-block;
+}
+.left img{
+    width: 100%;
+    border: 5px solid white;
+    margin-left: -15px;
+
+}
+.left span{
+    padding-left: 15px;
+    display: inline-block;
+
+}
+.left p{
+    font-size: 14px;
+    padding: 0px 15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+
+}
+.right{
+    width: 600px;
+    color: white;
+
+}
+.right .khoi{
+    background-color:#2c3e50;
+    height: 100px;
+    padding: 5px;
+    border-bottom :solid red ;
+}
+.khoi a.picture{
+    display:  block;
+    margin-right: 5px ;
+    width: 150px;
+    float: left;
+
+}
+.khoi a.picture img{
+    width: 150px;
+    border: 3px solid white;
+    margin-right: 5px ;
+    
+    margin-right: 10px;
+}
+.khoi a{
+    text-decoration: none;
+    color: white;
+    width: 400px;
+
+}
+.khoi a :hover{
+    text-decoration: underline;
+}
+ .khoi p{
+    color: white;
+    font-size: 16px;
+ }
+ .contentkhoi{
+    width: 450px;
+ }

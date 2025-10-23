@@ -1,0 +1,219 @@
+.nav{
+    width: 100%;
+    height: auto;
+    background-color:red;
+    text-align: center;
+
+}
+.nav a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: uppercase; /* chữ in hoa */
+    padding: 10px 20px;
+    display: inline-block;
+}
+.nav a:hover{
+    background-color: white;
+    color: red;
+}
+section{
+    width: 200px;
+    height: auto;
+}
+.left{
+    width: 500px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    background-color: #d63031;
+    
+    
+    
+
+}
+.left a{
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.left img{
+    width: 85%;
+    border: 8px solid white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+}
+.left span{
+    color: white;
+    display: block;
+}
+.left p{
+    font-size: 30px;
+    color: white;
+    
+
+}
+.right{
+    width: 100%;
+    background-color :#636e72;
+    
+    border-top:1px solid #d63031 ;
+    box-sizing: border-box; 
+    margin-right: 20px;
+    
+    
+   
+
+}
+
+.right1 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+}
+.right1 a{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+    
+    
+}
+.right1 span{
+    color: white;
+    display: block;
+}
+.right1 p{
+    font-size: 16px;
+    color: white;
+    border-bottom: 1px solid #d63031;
+    float: left;
+    
+}
+.right2 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+    
+    
+    
+    
+    
+    
+}
+.right2 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+}
+.right2 span{
+    color: white;
+    display: block;
+}
+.right2 p{
+    font-size: 16px;
+    color: white;
+    border-bottom: 1px solid #d63031;
+    
+}
+.right3 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+    
+   
+}
+.right3 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.right3 span{
+    color: white;
+    display: block;
+}
+.right3 p{
+    font-size: 16px;
+    color: white;
+    border-bottom: 1px solid #d63031;
+}.right4 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+    
+}
+.right4 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.right4 span{
+    color: white;
+    display: block;
+}
+.right4 p{
+    font-size: 16px;
+    color: white;
+    border-bottom: 1px solid #d63031;
+    float: left;
+}
+.right5 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+   
+}
+.right5 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.right5 span{
+    color: white;
+    display: block;
+}
+.right5 p{
+    font-size: 16px;
+    color: white;
+    border-bottom: 1px solid #d63031;
+    float: left;
+}
+.right6 img{
+    width: 50%;
+    border: 5px solid white;
+    float: left;
+   
+}
+.right6 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.right6 span{
+    color: white;
+    display: block;
+}
+.right6 p{
+    font-size: 16px;
+    color: white;
+    float: left;
+
+}

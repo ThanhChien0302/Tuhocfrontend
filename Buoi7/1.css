@@ -1,0 +1,56 @@
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 5px;
+
+}
+.khoi{
+width: 50%;
+height: 400px;
+background-color: aqua;
+}
+/* các đơn vị tính  */
+.cha{
+    font-size: 20px;
+}
+.con{
+    font-size: 1.2em; /* 24px  */
+    width: 1em;
+}
+.con p{
+    font-size: 1.5em;
+}
+.con h1{
+    font-size: 1rem;
+}
+.box{
+    width: 50vw;
+    height: 30vh;
+    background-color: blue;
+}
+@media(max-width:991px){
+    .khoi{
+        background-color: blueviolet;
+    }
+}
+@media(max-width:750px){
+    .main{
+        display: flexbox;
+
+    }
+    .khoi{
+        width: 100%;
+        height: 400px;
+        border: 1px solid black;
+        background-color: brown;
+    }
+    .box{
+        width: 100vw;
+    }
+    
+}

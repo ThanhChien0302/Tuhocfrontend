@@ -1,0 +1,42 @@
+/* khai báo biến */
+$mau1: blue;
+// quy tắc kế thừa code 
+// khai báo hàm
+@mixin kt() {
+    width: 200px;
+    height: auto;
+}
+h1 {
+    color: $mau1;
+    font-size: 20px;
+
+}
+
+.khoi {
+    width: 500px;
+    height: auto;
+    padding: 10px 10px;
+    color: aqua;
+}
+
+.cha {
+    background-color: black;
+
+    .con1 {
+        @include kt();
+
+        .khoi {
+            padding: 200px;
+        }
+    }
+
+    .con2 {
+        width: 200px;
+        height: auto;
+
+        a {
+            text-decoration: none;
+        }
+    }
+}
+
